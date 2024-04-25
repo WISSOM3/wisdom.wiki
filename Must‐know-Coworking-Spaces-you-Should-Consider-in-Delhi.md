@@ -1,5 +1,7 @@
 Delhi's bustling streets are full of coworking office spaces tailored to cater to the needs of freelancers, entrepreneurs, and remote workers. In this guide, we will navigate through the city's vibrant coworking scene to uncover premier venues designed to enhance your work experience. From fostering community connections to providing essential amenities, each space holds its unique charm, catering to a diverse range of professional needs and preferences.
 
+![Whizdom Coworking Spaces in Delhi and Gurugram](https://www.whizdomindia.com/assets/assets/images/offering_solution_1.jpg?v=2)
+
 What defines an exceptional coworking space?
 Before diving into the top contenders, let's first understand the key elements that distinguish an outstanding coworking environment:
 
